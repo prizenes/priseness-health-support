@@ -19,3 +19,4 @@
 | 2026-11-24 09:00 | 自動（定期実行） | 腰痛で休んだ従業員の職場復帰 / yotsu-kyugyo-shokuba-fukki（予定行がないため新テーマを追加） | 新規PRを作成しマージ | check_site.py OK |
 | 2026-11-27 09:00 | 自動（定期実行） | 食品工場の転倒・腰痛対策 / shokuhin-kojo-tento-yotsu（予定行がないため新テーマを追加） | 新規PRを作成しマージ | check_site.py OK |
 | 2026-12-01 09:00 | 自動（定期実行） | 腰痛ベルトは会社で配るべき？ / yotsu-belt-shokuba（予定行がないため新テーマを追加） | 新規PRを作成しマージ | check_site.py OK |
+| 2026-12-04 09:00 | 自動（定期実行） | 病院の看護職員の腰痛予防 / byoin-kango-yotsu-yobo（予定行がないため新テーマを追加） | 新規PRを作成しマージ | check_site.py OK |
