@@ -21,3 +21,4 @@
 | 2026-12-01 09:00 | 自動（定期実行） | 腰痛ベルトは会社で配るべき？ / yotsu-belt-shokuba（予定行がないため新テーマを追加） | 新規PRを作成しマージ | check_site.py OK |
 | 2026-12-04 09:00 | 自動（定期実行） | 病院の看護職員の腰痛予防 / byoin-kango-yotsu-yobo（予定行がないため新テーマを追加） | 新規PRを作成しマージ | check_site.py OK |
 | 2026-12-08 09:00 | 自動（定期実行） | 冬道の通勤中の転倒と通勤災害 / tsukin-tento-rousai（予定行がないため新テーマを追加） | 新規PRを作成しマージ | check_site.py OK |
+| 2026-12-11 09:00 | 自動（定期実行） | 建設業の腰痛・転倒予防 / kensetsu-yotsu-tento-yobo（予定行がないため新テーマを追加） | 新規PRを作成しマージ | check_site.py OK |
