@@ -23,3 +23,4 @@
 | 2026-12-08 09:00 | 自動（定期実行） | 冬道の通勤中の転倒と通勤災害 / tsukin-tento-rousai（予定行がないため新テーマを追加） | 新規PRを作成しマージ | check_site.py OK |
 | 2026-12-11 09:00 | 自動（定期実行） | 建設業の腰痛・転倒予防 / kensetsu-yotsu-tento-yobo（予定行がないため新テーマを追加） | 新規PRを作成しマージ | check_site.py OK |
 | 2026-12-15 08:50 | 自動（定期実行） | 来年度の安全衛生計画に腰痛・転倒対策を入れる / anzen-eisei-keikaku-yotsu-tento（予定行がないため新テーマを追加） | 新規PRを作成しマージ | check_site.py OK |
+| 2026-12-18 09:00 | 自動（定期実行） | ホテル・旅館の腰痛・転倒対策 / shukuhaku-gyo-yotsu-tento（予定行がないため新テーマを追加） | 新規PRを作成しマージ | check_site.py OK |
