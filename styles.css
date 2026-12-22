@@ -2082,3 +2082,4 @@ h3 {
 }
 .cs-band { padding-left: 0; padding-right: 0; }
 .cs-band > .section-inner { padding: 0 clamp(18px,4vw,32px); }
+.cs-hero-img { object-position: center 25%; }
