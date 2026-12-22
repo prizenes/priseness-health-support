@@ -626,6 +626,19 @@ footer a:hover{color:#3DD68C}
 .sticky-cta .s-primary{background:var(--green);color:#fff}
 .sticky-cta .s-secondary{background:var(--navy-soft);color:var(--navy);border:1.5px solid var(--navy)}
 @media(max-width:880px){.sticky-cta{display:flex}}
+/* ---------- case feature ---------- */
+.case-feature{background:var(--white)}
+.case-feature .cf-grid{display:grid;grid-template-columns:1.15fr 1fr;gap:40px;align-items:center;margin-top:28px}
+.cf-photo{margin:0}
+.cf-photo img{width:100%;height:auto;border-radius:14px;box-shadow:var(--shadow-lg)}
+.cf-photo figcaption{font-size:12.5px;color:var(--muted);margin-top:8px}
+.cf-company{display:inline-block;font-size:13px;font-weight:700;color:var(--green);background:var(--green-soft);border-radius:999px;padding:5px 14px;margin-bottom:12px}
+.cf-body h3{font-size:clamp(20px,2.4vw,24px);font-weight:900;line-height:1.5;margin-bottom:14px}
+.cf-points{list-style:none;display:grid;gap:10px;margin:0 0 22px;padding:0}
+.cf-points li{position:relative;padding-left:26px;font-size:15px;line-height:1.7}
+.cf-points li::before{content:"✓";position:absolute;left:0;top:0;color:var(--green);font-weight:900}
+.cf-ctas{display:flex;flex-wrap:wrap;gap:12px}
+@media(max-width:880px){.case-feature .cf-grid{grid-template-columns:1fr;gap:24px}}
 </style>
 </head>
 <body>
@@ -642,6 +655,7 @@ footer a:hover{color:#3DD68C}
       <a href="#services">サービス</a>
       <a href="#plans">料金</a>
       <a href="#subsidy">補助金</a>
+      <a href="#case">導入事例</a>
       <a href="#faq">よくある質問</a>
       <a href="/blog">コラム</a>
     </nav>
@@ -667,6 +681,7 @@ footer a:hover{color:#3DD68C}
         <span>✓ 理学療法士（国家資格）が直接対応</span>
         <span>✓ 60歳以上の従業員1名から補助金対象の可能性</span>
         <span>✓ 相談・お見積り無料／契約は迫りません</span>
+        <span>✓ 札幌の企業で従業員体力測定会を実施</span>
       </div>
     </div>
     <div class="hero-visual">
@@ -923,6 +938,35 @@ footer a:hover{color:#3DD68C}
     <div class="mini-check">
       <p>自社の業種に当てはまる課題、ありましたか?<br class="sp-br">まずは3分で、職場のリスクを数値で確かめられます。</p>
       <a class="btn btn-check btn-sm" href="/workplace-low-back-pain-check#low-back-check">無料｜3分で職場リスクチェック <span class="arw">→</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CASE ================= -->
+<section class="case-feature" id="case">
+  <div class="wrap">
+    <span class="eyebrow">導入事例</span>
+    <h2 class="sec-title">札幌の企業で、従業員体力測定会を行いました</h2>
+    <p class="sec-lead">理学療法士が会社に伺い、従業員の筋力・歩く力・姿勢をその場で測定。結果票は測定後すぐにお渡しします。</p>
+    <div class="cf-grid">
+      <figure class="cf-photo">
+        <img width="1600" height="900" src="/assets/cases/case-gait.webp" alt="会議室で従業員の歩き方をAI解析用に撮影している体力測定会の様子" loading="lazy">
+        <figcaption>参加者の顔と名札にはモザイクをかけています。</figcaption>
+      </figure>
+      <div class="cf-body">
+        <span class="cf-company">北ガスジープレックス株式会社様｜2026年12月</span>
+        <h3>3つのブースで、体の「今」を数字に</h3>
+        <ul class="cf-points">
+          <li>太ももの前の筋力と握力を左右で測定</li>
+          <li>2ステップテストで歩く力（移動機能）を確認</li>
+          <li>立ち姿勢と歩き方をAIで解析し、別紙でお渡し</li>
+          <li>A4の結果票を印刷し、終わった方からその場で手渡し</li>
+        </ul>
+        <div class="cf-ctas">
+          <a class="btn btn-primary" href="/cases/kitagas-gplex">事例とレポート見本を見る <span class="arw">→</span></a>
+          <a class="btn btn-outline" href="/contact">体力測定会を相談する</a>
+        </div>
+      </div>
     </div>
   </div>
 </section>
@@ -1375,6 +1419,7 @@ footer a:hover{color:#3DD68C}
       </div>
       <nav class="foot-nav" aria-label="フッターナビゲーション">
         <a href="/services">サービス内容</a>
+        <a href="/cases">導入事例</a>
         <a href="/check">職場の健康リスク3分チェック</a>
         <a href="/workplace-low-back-pain-check">職場の腰痛リスクチェック表</a>
         <a href="/plans">料金プラン</a>

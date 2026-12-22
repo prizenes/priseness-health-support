@@ -45,7 +45,7 @@ def ld_blocks(f, s):
     return out
 
 
-pages = sorted(glob.glob("*.html")) + sorted(glob.glob("blog/*.html"))
+pages = sorted(glob.glob("*.html")) + sorted(glob.glob("blog/*.html")) + sorted(glob.glob("cases/*.html"))
 articles = [f for f in sorted(glob.glob("blog/*.html")) if not f.endswith("index.html")]
 
 # 全ページ共通
