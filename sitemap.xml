@@ -2,11 +2,11 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://priseness-health-support.vercel.app/</loc>
-    <lastmod>2026-10-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://priseness-health-support.vercel.app/services</loc>
-    <lastmod>2026-10-15</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://priseness-health-support.vercel.app/plans</loc>
@@ -142,6 +142,14 @@
   </url>
   <url>
     <loc>https://priseness-health-support.vercel.app/blog/hiyari-hatto-tento-yotsu</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://priseness-health-support.vercel.app/cases</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://priseness-health-support.vercel.app/cases/kitagas-gplex</loc>
     <lastmod>2026-12-22</lastmod>
   </url>
 </urlset>
