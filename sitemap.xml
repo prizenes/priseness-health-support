@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://priseness-health-support.vercel.app/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://priseness-health-support.vercel.app/services</loc>
@@ -30,7 +30,7 @@
   </url>
   <url>
     <loc>https://priseness-health-support.vercel.app/blog</loc>
-    <lastmod>2026-10-20</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://priseness-health-support.vercel.app/blog/unso-soko-yotsu-taisaku</loc>
@@ -143,6 +143,10 @@
   <url>
     <loc>https://priseness-health-support.vercel.app/blog/hiyari-hatto-tento-yotsu</loc>
     <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://priseness-health-support.vercel.app/blog/seisou-gyo-yotsu-tento</loc>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://priseness-health-support.vercel.app/cases</loc>
