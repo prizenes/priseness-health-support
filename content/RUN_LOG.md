@@ -26,3 +26,4 @@
 | 2026-12-18 09:00 | 自動（定期実行） | ホテル・旅館の腰痛・転倒対策 / shukuhaku-gyo-yotsu-tento（予定行がないため新テーマを追加） | 新規PRを作成しマージ | check_site.py OK |
 | 2026-12-22 08:50 | 自動（定期実行） | 転倒・腰痛のヒヤリハットの集め方と活かし方 / hiyari-hatto-tento-yotsu（予定行がないため新テーマを追加） | 新規PRを作成しマージ | check_site.py OK |
 | 2026-12-25 08:50 | 自動（定期実行） | ビル清掃・ビルメンテナンスの腰痛・転倒対策 / seisou-gyo-yotsu-tento（予定行がないため新テーマを追加） | 新規PRを作成しマージ | check_site.py OK |
+| 2026-12-29 08:50 | 自動（定期実行） | 外国人従業員への転倒・腰痛の安全衛生教育 / gaikokujin-tento-yotsu-kyoiku（予定行がないため新テーマを追加） | 新規PRを作成しマージ | check_site.py OK |
